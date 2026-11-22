@@ -1,0 +1,15 @@
+Trivia Game
+
+The game asks five trivia questions.
+
+For multiple choice questions, type A, B, C, or D.
+
+For true or false questions, type true or false.
+
+Click Submit Answer after entering your answer.
+
+Correct answers give you points.
+
+The game displays your final score after all questions are finished.
+
+The highest score is saved in highscore.txt.
